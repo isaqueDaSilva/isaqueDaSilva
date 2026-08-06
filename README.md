@@ -8,7 +8,7 @@ To bridge theory and practice, I leverage my **iOS development** skills to build
 
 ### 🚀 Projects & Exploration
 
-* **[Voice Memos](https://github.com/your-username/VoiceMemos):** Recently completed Phase 1! This project serves as the gateway to my ongoing signal processing roadmap, focusing on real-time sound intensity measurement. I plan to continue advancing this project (with spectrograms and noise reduction ahead) as well as building new apps along the way.
+* **[Voice Memos](https://github.com/isaqueDaSilva/Voice-Memos):** Recently completed Phase 1! This project serves as the gateway to my ongoing signal processing roadmap, focusing on real-time sound intensity measurement. I plan to continue advancing this project (with spectrograms and noise reduction ahead) as well as building new apps along the way.
 
 ---
 
