@@ -1,79 +1,31 @@
-# 👋 Hey everybody, I'm Isaque Machado
+# Hi there, I'm Isaque Machado 👋
 
-**Math. Physics. Logic. Code.**
+I'm an **Electrical Engineering student** with a deep passion for **Signal Processing**. In my free time, I love researching how signals work and exploring how processing and analyzing them can solve real-world problems. 
 
----
-
-## ✨ About Me
-Hello! I'm Isaque Machado, a software developer passionate about creating application-based solutions that solve problems and make a difference in the daily lives of those who use them.
-
-I'm passionate about mathematics and physics, and that's why I always like to incorporate them, whether to use them myself or to base my work on their models, in order to propose something solid and mature enough for its full usefulness in the solution.
-
-Furthermore, I like to always stay updated and informed about new techniques and concepts, with the aim of learning, experimenting, and applying them to my projects.
+To bridge theory and practice, I leverage my **iOS development** skills to build native applications. This allows me to validate concepts, sharpen my understanding, and discover practical applications for signal processing in everyday technology.
 
 ---
 
-## 🛠️ Tech Stack
-![Swift](https://skillicons.dev/icons?i=swift)
-![C++](https://skillicons.dev/icons?i=cpp)
-![TypeScript](https://skillicons.dev/icons?i=ts)
+### 🚀 Projects & Exploration
 
+* **[Voice Memos](https://github.com/your-username/VoiceMemos):** Recently completed Phase 1! This project serves as the gateway to my ongoing signal processing roadmap, focusing on real-time sound intensity measurement. I plan to continue advancing this project (with spectrograms and noise reduction ahead) as well as building new apps along the way.
 
 ---
 
-## 🚀 My Projects
+### 🛠️ Tech Stack & Skills
 
-### Image Filter
-A lightweight concept app to apply filters in an image.
-
-**✨ Features**
-  * Retrieves photos from the user's personal photo library
-  * Displays the original and edited images
-  * Applies and processes filters on the device
-  * Undoes and redoes filters
-  * Saves edited images to the user's personal photo library
-
-🔗 [Go to Repository](https://github.com/isaqueDaSilva/Image-Filter)
+* **Primary:** Swift, SwiftUI, AVFoundation (iOS & macOS)
+* **Foundational:** C++, Python
 
 ---
 
-### Voice Memos
-A simple iOS and macOS recorder app
-
-**✨ Features**
-  * Real‑time dBFS visualization during recording and playback
-  * Recording and playback
-  * On‑device file storage
-
-🔗 [Go to Repository](https://github.com/isaqueDaSilva/Voice-Memos)
-
----
-
-### Expense Tracker API
-Designed to simplify expense tracking, offering categorization, filtering and secure authentication.
-
-**✨ Features**
-  * Secure authentication with JWT
-  * Token refresh
-  * Route protection
-  * Robust data validation
-  * Complete expense and category CRUD
-  * Expense categorization
-  * Date and category filters
-  * Results pagination
-  * Standard category system
-
-🔗 [Go to Repository](https://github.com/isaqueDaSilva/Expense-Tracker-API.git)
-
----
-
-## 📣 Let's Connect!  
-I'm always excited to collaborate, share knowledge, and contribute to meaningful projects. Feel free to explore my work and following me on my social medias if you'd like to connect!  <br>
+### 📫 Let's Connect!
 
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:isaqued@icloud.com)
 [![X](https://skillicons.dev/icons?i=twitter)](https://x.com/dev_zaquin?s=21)
 [![Linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/isaquedasilva)
-<!-- [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://isaquemach.medium.com) -->
+
+---
 
 > Being the richest man in the cemetery doesn't matter to me. Going to bed at night saying we've done something wonderful, that's what matters to me. - Steve Jobs
 > 
