@@ -1,21 +1,30 @@
 # Hi there, I'm Isaque Machado 👋
 
-I'm an **Electrical Engineering student** with a deep passion for **Signal Processing**. In my free time, I love researching how signals work and exploring how processing and analyzing them can solve real-world problems. 
+Electrical Engineering student at **UERJ** (Electronic Systems track), with a focus on **microelectronics, semiconductor physics, and telecommunication systems.**
 
-To bridge theory and practice, I leverage my **iOS development** skills to build native applications. This allows me to validate concepts, sharpen my understanding, and discover practical applications for signal processing in everyday technology.
-
----
-
-### 🚀 Projects & Exploration
-
-* **[Voice Memos](https://github.com/isaqueDaSilva/Voice-Memos):** Recently completed Phase 1! This project serves as the gateway to my ongoing signal processing roadmap, focusing on real-time sound intensity measurement. I plan to continue advancing this project (with spectrograms and noise reduction ahead) as well as building new apps along the way.
+Beyond the core curriculum, I have been deepening my knowledge in wave theory, electromagnetism, circuit theory, CAD workflows, and digital logic. This learning will enable the realization of **two personal projects**, scheduled for completion by 2027—both aimed at addressing **real-world challenges**, with a priority on operational efficiency and budgetary feasibility.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🚀 Current Focus
 
-* **Primary:** Swift, SwiftUI, AVFoundation (iOS & macOS)
-* **Foundational:** C++, Python
+* **Fundamentals & Hardware Design:** Deepening studies in circuit theory, digital logic, computer architecture, and CAD/EDA workflows.
+* **2027 Roadmap:** Moving from theory into two practical, cost-conscious engineering projects designed around real daily constraints.
+
+---
+
+### 📂 Projects & Repositories
+
+* **[Image Filter](https://github.com/isaqueDaSilva/Image-Filter):** Integrates C++ image processing logic with a Swift interface, focusing on multi-language integration and memory management.
+* **[Voice Memos](https://github.com/isaqueDaSilva/Voice-Memos):** Explores audio capture and real-time sound intensity measurement, serving as an entry point for applied signal processing concepts.
+
+---
+
+### 🛠️ Tools & Technologies
+
+* **Hardware & Engineering:** CAD/EDA Workflows, Digital Logic, Circuit Theory *(ongoing)*
+* **Programming:** C++, Python
+* **Complementary / Ecosystem:** Swift, Git & GitHub
 
 ---
 
@@ -23,13 +32,14 @@ To bridge theory and practice, I leverage my **iOS development** skills to build
 
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:isaqued@icloud.com)
 [![X](https://skillicons.dev/icons?i=twitter)](https://x.com/dev_zaquin?s=21)
-[![Linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/isaquedasilva)
+[![Linkedin](https://skillicons.dev/icons?i=linkedin)](www.linkedin.com/in/isaquemachado)
 
 ---
 
 > Being the richest man in the cemetery doesn't matter to me. Going to bed at night saying we've done something wonderful, that's what matters to me. - Steve Jobs
-> 
+
 **Thank you for stopping by!**
+
 <!--
 **isaqueDaSilva/isaqueDaSilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
