@@ -32,7 +32,7 @@ Beyond the core curriculum, I have been deepening my knowledge in wave theory, e
 
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:isaqued@icloud.com)
 [![X](https://skillicons.dev/icons?i=twitter)](https://x.com/dev_zaquin?s=21)
-[![Linkedin](https://skillicons.dev/icons?i=linkedin)](www.linkedin.com/in/isaquemachado)
+[![Linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/isaquemachado)
 
 ---
 
